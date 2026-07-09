@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Developer illustration</title>
+  <desc id="desc">A simple illustration of a person working on a laptop with a desktop and charts.</desc>
+  <rect width="640" height="480" rx="24" fill="#eef5ff"/>
+  <rect x="80" y="90" width="480" height="300" rx="20" fill="#ffffff"/>
+  <rect x="120" y="140" width="240" height="160" rx="12" fill="#d7e8ff"/>
+  <rect x="380" y="160" width="120" height="90" rx="10" fill="#005fcc"/>
+  <circle cx="240" cy="220" r="40" fill="#f4c095"/>
+  <path d="M200 280c0-35 26-65 60-65h20c34 0 60 30 60 65v50H200z" fill="#14213d"/>
+  <rect x="180" y="320" width="120" height="18" rx="9" fill="#14213d"/>
+  <rect x="380" y="270" width="100" height="90" rx="10" fill="#92bff7"/>
+  <rect x="420" y="290" width="20" height="50" fill="#ffffff"/>
+</svg>

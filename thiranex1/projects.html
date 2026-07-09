@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="View selected projects that demonstrate semantic HTML and accessibility skills." />
+    <meta name="keywords" content="projects, web design, portfolio, accessibility" />
+    <meta name="author" content="Your Name" />
+    <title>Projects | Your Name Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="index.html" aria-label="Go to the home page">Your Name</a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="section" aria-labelledby="projects-title">
+        <div class="container">
+          <p class="eyebrow">Featured Work</p>
+          <h1 id="projects-title">Projects that focus on clarity and accessibility.</h1>
+          <div class="card-grid">
+            <article class="card">
+              <h2>Accessible Portfolio</h2>
+              <p>A responsive website built with semantic HTML5 and WCAG-friendly navigation.</p>
+            </article>
+            <article class="card">
+              <h2>Semantic Blog Layout</h2>
+              <p>A content-focused landing page that uses sections, articles, and clear headings for readability.</p>
+            </article>
+            <article class="card">
+              <h2>Accessibility Audit</h2>
+              <p>A documentation-style project that highlights keyboard support, ARIA usage, and contrast improvements.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 Your Name. All rights reserved.</p>
+        <p><a href="contact.html">Contact me</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
